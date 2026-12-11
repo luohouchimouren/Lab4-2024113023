@@ -10,11 +10,12 @@ import static org.junit.Assert.assertEquals;
 public class L2024113023_5_Test {
 
     /** 测试目的：验证题目示例1；用例 nums=[3,5,6,7], target=9，期望结果为4。 */
-@Test
-public void testExample1() {
-    Solution5 solution = new Solution5();
-    assertEquals(5, solution.numSubseq(new int[]{3, 5, 6, 7}, 9));
-}
+    @Test
+    public void testExample1() {
+        Solution5 solution = new Solution5();
+        assertEquals(4, solution.numSubseq(new int[]{3, 5, 6, 7}, 9));
+    }
+
     /** 测试目的：验证重复元素的计数；用例 nums=[3,3,6,8], target=10，期望结果为6。 */
     @Test
     public void testExample2WithDuplicates() {
